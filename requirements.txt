@@ -1,0 +1,7 @@
+tensorflow==2.15.0
+torch==2.2.0
+torchvision
+matplotlib
+numpy
+pandas
+scikit-learn

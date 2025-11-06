@@ -1,0 +1,39 @@
+{
+    "project": "Image Classification on Fashion-MNIST",
+    "dataset": "Fashion-MNIST",
+    "date": "2025-10-12 06:44:39",
+    "models": [
+        {
+            "name": "Simple CNN",
+            "accuracy": 0.9094,
+            "precision": 0.9097762420959032,
+            "recall": 0.9094,
+            "f1_score": 0.9094045938603822,
+            "parameters": 225034
+        },
+        {
+            "name": "Deep CNN",
+            "accuracy": 0.9086,
+            "precision": 0.9095239415765988,
+            "recall": 0.9086,
+            "f1_score": 0.9087467598202862,
+            "parameters": 489738
+        },
+        {
+            "name": "Residual CNN",
+            "accuracy": 0.9272,
+            "precision": 0.929123294095882,
+            "recall": 0.9272,
+            "f1_score": 0.9275809340039212,
+            "parameters": 355434
+        }
+    ],
+    "best_model": "Residual CNN",
+    "best_accuracy": 0.9272,
+    "training_config": {
+        "epochs": 25,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "optimizer": "Adam"
+    }
+}
